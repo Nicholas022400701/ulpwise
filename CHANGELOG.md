@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.6 (2026-12-13)
+
+No code changes. The AI disclosure in the README now names Claude and Grok, and the package was republished so that
+the PyPI page shows it.
+
 ## 0.3.5 (2026-10-28)
 
 - kornia 0.9.0 (released 2026-10-23) contains every kornia fix in the corpus and torchrl 0.14.1 (2026-10-10) the four
