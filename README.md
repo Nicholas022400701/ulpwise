@@ -386,7 +386,7 @@ cross-checks both against `fractions.Fraction` and `decimal.Decimal` at 80 digit
 
 ## AI disclosure
 
-This project is written with an AI coding agent (Claude) working for
+This project is written with AI coding agents (Claude and Grok) working for
 区梓灏 ([@Nicholas022400701](https://github.com/Nicholas022400701)), who owns the repository and
 reviews what is published. The same pipeline produced the upstream fixes in the corpus; each of
 those pull requests carries the same disclosure.
